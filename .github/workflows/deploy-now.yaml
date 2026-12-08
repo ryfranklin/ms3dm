@@ -16,48 +16,51 @@ jobs:
   deploy-now:
     runs-on: ubuntu-latest
     steps:
+      # retrieve-project-info-action was removed from the ionos-deploy-now
+      # org; project-action with action: retrieve-info replaces it. It
+      # returns one JSON output, `info`, with deployment-enabled and branch-id.
       - name: Fetch project data
-        uses: ionos-deploy-now/retrieve-project-info-action@v1
+        uses: ionos-deploy-now/project-action@v1
         id: project
         with:
+          action: retrieve-info
           api-key: ${{ secrets.IONOS_API_KEY }}
-          project: ${{ secrets.IONOS_PROJECT_ID }}
+          project-id: ${{ secrets.IONOS_PROJECT_ID }}
           service-host: api-us.ionos.space
 
       - name: checkout
-        if: ${{ steps.project.outputs.deployment-enabled == 'true' }}
+        if: ${{ fromJson(steps.project.outputs.info).deployment-enabled }}
         uses: actions/checkout@v2
         with:
           submodules: 'recursive'
 
       - name: Render templates
-        if: ${{ steps.project.outputs.deployment-enabled == 'true' }}
+        if: ${{ fromJson(steps.project.outputs.info).deployment-enabled }}
         uses: ionos-deploy-now/template-renderer-action@v1
         id: template
         with:
           secrets: |
 
       - name: Setup Node
-        if: ${{ steps.project.outputs.deployment-enabled == 'true' }}
+        if: ${{ fromJson(steps.project.outputs.info).deployment-enabled }}
         uses: actions/setup-node@v4
         with:
           node-version: 20.x
 
       - name: Build Node assets
-        if: ${{ steps.project.outputs.deployment-enabled == 'true' }}
+        if: ${{ fromJson(steps.project.outputs.info).deployment-enabled }}
         env:
           CI: true
-          SITE_URL: ${{ steps.project.outputs.site-url }}
         run: |
           npm ci
           npm run build
 
       - name: Deploy to IONOS
-        if: ${{ steps.project.outputs.deployment-enabled == 'true' }}
+        if: ${{ fromJson(steps.project.outputs.info).deployment-enabled }}
         uses: ionos-deploy-now/deploy-to-ionos-action@v1
         with:
           project: ${{ secrets.IONOS_PROJECT_ID }}
-          branch-id: ${{ steps.project.outputs.branch-id }}
+          branch-id: ${{ fromJson(steps.project.outputs.info).branch-id }}
           service-host: api-us.ionos.space
           api-key: ${{ secrets.IONOS_API_KEY }}
           dist-folder: build
