@@ -29,8 +29,9 @@ const Contact = () => {
             Tell me about the workflow.
           </Typography>
           <Typography color="text.secondary" sx={{ marginBottom: 4, lineHeight: 1.75 }}>
-            Book a 30-minute discovery, or send details on an AI Ops Sprint,
-            Internal Docs Q&amp;A, or a Monthly Builder Retainer. I ship
+            Book a 30-minute discovery, or send details on a Foundation build,
+            an AI Ops Sprint, an Advanced Technical Pipeline, or a
+            Monthly Builder Retainer. I ship
             production data and agent systems on AWS, with evals and a human
             go/no-go. Capacity is about 10 to 15 hours a week, so the next slot
             is limited. Every inquiry gets a principal-level response.

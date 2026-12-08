@@ -73,8 +73,9 @@ const CallToAction = () => {
             sx={{ maxWidth: 620, margin: '0 auto 32px', lineHeight: 1.7 }}
           >
             Capacity is about 10 to 15 hours a week, so the next slot is limited.
-            Start with an AI Ops Sprint or Internal Docs Q&amp;A, then a Monthly
-            Builder Retainer if you want it kept in production. Prefer a short
+            Start with a Foundation build or an AI Ops Sprint, move up to an
+            Advanced Technical Pipeline when you need high-precision answers, then a
+            Monthly Builder Retainer if you want it kept in production. Prefer a short
             call first? Book a 30-minute discovery.
           </Typography>
 
