@@ -27,7 +27,7 @@ const offers = [
     index: '02',
     label: 'Sprint',
     title: 'AI Ops Sprint',
-    offer: '$3,500 to $6,000 · 2 to 3 weeks · about 25 to 40 hours',
+    offer: '$3,500 to $6,000 · 2 to 3 weeks',
     body:
       'One painful workflow put into production. Typical targets: invoice ' +
       'triage, support draft-and-approve, a report narrative from a warehouse, ' +
@@ -52,7 +52,7 @@ const offers = [
     index: '04',
     label: 'Retainer',
     title: 'Monthly Builder Retainer',
-    offer: '$2,000 to $3,500 / month · 8 to 12 hours / month',
+    offer: '$2,000 to $3,500 / month',
     body:
       'After a sprint: monitoring, small improvements, and roughly one new ' +
       'automation per month.',
@@ -92,8 +92,8 @@ const Engagements = () => {
           Foundation build that gets your docs into a secure knowledge vault
           you own. The next step is an AI Ops Sprint: one painful workflow put
           into production in 2 to 3 weeks, which I can then maintain on a small
-          retainer. Capacity is about 10 to 15 hours a week, so the next slot
-          is limited.
+          retainer. I run one build engagement at a time, alongside a few
+          retainer clients, so every project is delivered by me end to end.
         </Typography>
       </Box>
 
@@ -211,7 +211,7 @@ const Engagements = () => {
           fontSize: '0.95rem',
         }}
       >
-        This is production work: data and agent systems on AWS, evals, and a
+        This is production work: data and agent systems on your cloud, evals, and a
         human go/no-go on every release. Not slide-deck strategy consulting.
       </Typography>
 

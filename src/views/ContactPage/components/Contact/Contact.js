@@ -14,7 +14,7 @@ import { CALENDLY_URL, CALENDLY_LABEL } from 'config/calendly';
  */
 const details = [
   { label: 'Email', value: 'ryan.franklin@ms3dm.tech' },
-  { label: 'Working style', value: 'Remote, working with teams on AWS' },
+  { label: 'Working style', value: 'Remote, working with teams on AWS, Azure, Google Cloud, Snowflake and Databricks' },
 ];
 
 const Contact = () => {
@@ -30,11 +30,12 @@ const Contact = () => {
           </Typography>
           <Typography color="text.secondary" sx={{ marginBottom: 4, lineHeight: 1.75 }}>
             Book a 30-minute discovery, or send details on a Foundation build,
-            an AI Ops Sprint, an Advanced Technical Pipeline, or a
-            Monthly Builder Retainer. I ship
-            production data and agent systems on AWS, with evals and a human
-            go/no-go. Capacity is about 10 to 15 hours a week, so the next slot
-            is limited. Every inquiry gets a principal-level response.
+            an AI Ops Sprint, an Advanced Technical Pipeline, or a Monthly
+            Builder Retainer. I ship production data and agent systems on your
+            cloud, with evals and a human go/no-go. I run one build engagement
+            at a time, alongside a few retainer clients, so every project is
+            delivered by me end to end. Every inquiry gets a principal-level
+            response.
           </Typography>
 
           <Box display="flex" flexDirection="column" gap={2} marginBottom={4}>
