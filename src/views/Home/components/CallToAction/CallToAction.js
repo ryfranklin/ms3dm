@@ -74,8 +74,9 @@ const CallToAction = () => {
           >
             I run one build engagement at a time, alongside a few retainer
             clients, so every project is delivered by me end to end.
-            Start with an AI Ops Sprint or Internal Docs Q&amp;A, then a Monthly
-            Builder Retainer if you want it kept in production. Prefer a short
+            Start with a Foundation build or an AI Ops Sprint, move up to an
+            Advanced Technical Pipeline when you need high-precision answers, then a
+            Monthly Builder Retainer if you want it kept in production. Prefer a short
             call first? Book a 30-minute discovery.
           </Typography>
 

@@ -13,6 +13,18 @@ import Button from '@mui/material/Button';
 const offers = [
   {
     index: '01',
+    label: 'Knowledge vault',
+    title: 'Foundation',
+    offer: '$4,000 to $8,000 · 3 to 4 weeks',
+    body:
+      'The foundation offer: your SOPs, contracts, and product docs gathered ' +
+      'into one secure knowledge vault you own, with simple Q&A on top as a ' +
+      'private app or a Slack bot.',
+    deliverable:
+      'An organized, access-controlled knowledge vault and a working Q&A front end.',
+  },
+  {
+    index: '02',
     label: 'Sprint',
     title: 'AI Ops Sprint',
     offer: '$3,500 to $6,000 · 2 to 3 weeks',
@@ -24,18 +36,20 @@ const offers = [
       'Working pipeline, a short runbook, and before/after metrics.',
   },
   {
-    index: '02',
-    label: 'Q&A',
-    title: 'Internal Docs Q&A (RAG)',
-    offer: '$4,000 to $8,000 · 3 to 4 weeks',
+    index: '03',
+    label: 'Advanced',
+    title: 'Advanced Technical Pipeline',
+    offer: '$8,000 to $15,000 · 4 to 6 weeks',
     body:
-      'Secure chat over your SOPs, contracts, or product docs, as a private ' +
-      'app or a Slack bot.',
+      'The Sprint automates one workflow; this delivers accurate answers ' +
+      'across your whole knowledge vault, with cited sources on every answer ' +
+      'and a test set of real questions that must pass before each release. ' +
+      'It requires advanced tooling and dedicated compute resources.',
     deliverable:
-      'Working Q&A with source citations, plus an eval set of about 20 golden questions.',
+      'A production answer system with cited sources, a test set of real questions, and an accuracy report.',
   },
   {
-    index: '03',
+    index: '04',
     label: 'Retainer',
     title: 'Monthly Builder Retainer',
     offer: '$2,000 to $3,500 / month',
@@ -71,20 +85,21 @@ const Engagements = () => {
           color="text.primary"
           sx={{ fontWeight: 600, marginBottom: 2 }}
         >
-          Three fixed-scope packages.
+          Four fixed-scope packages.
         </Typography>
         <Typography color="text.secondary" sx={{ lineHeight: 1.65 }}>
-          Most teams have AI ideas and no shipping path. I take one painful
-          workflow and put it in production in 2 to 3 weeks, then can maintain
-          it on a small retainer. I run one build engagement at a time,
-          alongside a few retainer clients, so every project is delivered by me
-          end to end.
+          Most teams have AI ideas and no shipping path. I start with a
+          Foundation build that gets your docs into a secure knowledge vault
+          you own. The next step is an AI Ops Sprint: one painful workflow put
+          into production in 2 to 3 weeks, which I can then maintain on a small
+          retainer. I run one build engagement at a time, alongside a few
+          retainer clients, so every project is delivered by me end to end.
         </Typography>
       </Box>
 
       <Grid container spacing={3}>
         {offers.map((item, i) => (
-          <Grid item xs={12} md={4} key={item.index}>
+          <Grid item xs={12} sm={6} lg={3} key={item.index}>
             <Card
               component="a"
               href="/contact-page"
